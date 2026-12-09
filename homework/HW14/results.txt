@@ -1,0 +1,33 @@
+$ lake build      (Lean v4.36.0, clean build)
+
+LambdaCalculus/Shallow.lean:96:0: 2 + 3   = 5
+LambdaCalculus/Shallow.lean:97:0: 2 * 3   = 6
+LambdaCalculus/Shallow.lean:98:0: 2 ^ 10  = 1024
+LambdaCalculus/Shallow.lean:99:0: pred 7  = 6
+LambdaCalculus/Shallow.lean:100:0: pred 0  = 0
+LambdaCalculus/Shallow.lean:101:0: not true = false
+LambdaCalculus/Shallow.lean:102:0: fst (pair "left" "right") = left
+LambdaCalculus/Shallow.lean:201:0: 'HW14.Shallow.cadd_correct' does not depend on any axioms
+LambdaCalculus/Shallow.lean:202:0: 'HW14.Shallow.cexp_correct' depends on axioms: [Quot.sound]
+LambdaCalculus/Shallow.lean:203:0: 'HW14.Shallow.cpred_correct' does not depend on any axioms
+LambdaCalculus/Deep.lean:143:0: ok      not true  = false
+LambdaCalculus/Deep.lean:144:0: ok      and true false = false
+LambdaCalculus/Deep.lean:145:0: ok      or false true  = true
+LambdaCalculus/Deep.lean:146:0: ok      succ 4    = 5
+LambdaCalculus/Deep.lean:147:0: ok      2 + 3     = 5
+LambdaCalculus/Deep.lean:148:0: ok      3 * 4     = 12
+LambdaCalculus/Deep.lean:149:0: ok      2 ^ 3     = 8
+LambdaCalculus/Deep.lean:150:0: ok      3 ^ 2     = 9
+LambdaCalculus/Deep.lean:151:0: ok      pred 5    = 4
+LambdaCalculus/Deep.lean:152:0: ok      pred 0    = 0
+LambdaCalculus/Deep.lean:153:0: ok      iszero 0  = true
+LambdaCalculus/Deep.lean:154:0: ok      iszero 2  = false
+LambdaCalculus/Deep.lean:155:0: ok      fact 3    = 6   (Y combinator)
+LambdaCalculus/Deep.lean:156:0: ok      Ω has no normal form within 1000 steps
+LambdaCalculus/Deep.lean:158:0: 2 + 3 ⟶* λ λ (1 (1 (1 (1 (1 0)))))
+LambdaCalculus/Deep.lean:159:0: Ω ⟶ (λ (0 0) λ (0 0))
+LambdaCalculus/Deep.lean:160:0: fact 3 ⟶* λ λ (1 (1 (1 (1 (1 (1 0))))))   (646 β-steps)
+LambdaCalculus/Deep.lean:227:0: 'HW14.Deep.two_plus_three' depends on axioms: [propext]
+LambdaCalculus/Deep.lean:228:0: 'HW14.Deep.Omega_diverges' depends on axioms: [propext]
+LambdaCalculus/Deep.lean:229:0: 'HW14.Deep.selfApp_untypable' does not depend on any axioms
+Build completed successfully (8 jobs).
